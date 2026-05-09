@@ -1,0 +1,20 @@
+# Rojo / Roblox build artifacts
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
+
+# Rojo serve logs (from SessionStart hook)
+.rojo-serve.log
+.rojo-serve.err.log
+.rojo-serve.hook.log
+
+# Personal Claude Code overrides (project settings.json IS committed)
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

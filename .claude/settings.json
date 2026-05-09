@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\OneDrive\\Documents\\RobloxProjects\\AssetWorkshop\\.claude\\scripts\\start-rojo.ps1\"",
+            "async": true,
+            "statusMessage": "Starting rojo serve in background..."
+          }
+        ]
+      }
+    ]
+  }
+}

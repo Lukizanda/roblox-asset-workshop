@@ -1,0 +1,12 @@
+{
+  "name": "AssetWorkshop",
+  "tree": {
+    "$className": "DataModel",
+
+    "ServerStorage": {
+      "Workshop": {
+        "$path": "src/Workshop"
+      }
+    }
+  }
+}
