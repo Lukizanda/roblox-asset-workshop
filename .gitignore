@@ -8,6 +8,24 @@ sourcemap.json
 .rojo-serve.err.log
 .rojo-serve.hook.log
 
+# Pipeline binary assets — track manifest JSONs and folder structure only
+pipelines/**/*.fbx
+pipelines/**/*.glb
+pipelines/**/*.gltf
+pipelines/**/*.obj
+pipelines/**/*.mtl
+pipelines/**/*.blend
+pipelines/**/*.blend1
+pipelines/**/*.png
+pipelines/**/*.jpg
+pipelines/**/*.jpeg
+pipelines/**/*.tga
+pipelines/**/*.exr
+pipelines/**/*.mp4
+pipelines/**/*.webm
+pipelines/**/*.mov
+pipelines/**/*.zip
+
 # Personal Claude Code overrides (project settings.json IS committed)
 .claude/settings.local.json
 
