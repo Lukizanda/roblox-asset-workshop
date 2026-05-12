@@ -7,6 +7,12 @@
       "Workshop": {
         "$path": "src/Workshop"
       }
+    },
+
+    "ServerScriptService": {
+      "TestHarness": {
+        "$path": "src/server"
+      }
     }
   }
 }
